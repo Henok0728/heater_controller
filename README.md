@@ -1,6 +1,6 @@
-# Water Heater Controller
+# Temperature Heater Controller
 
-An Arduino-based water heater controller that reads temperature from a 10 kΩ
+An Arduino-based heater controller that reads temperature from a 10 kΩ
 NTC thermistor and switches the heater through a relay. The firmware uses a
 60 °C target with 3 °C hysteresis, turns the heater off at 75 °C, and switches
 it off if the sensor reading is invalid. The project includes the controller
@@ -8,11 +8,11 @@ PCB design and Arduino firmware.
 
 ## PCB
 
-![3D view of the water heater controller PCB](assets/heat_controller.png)
+![3D view of the temperature heater controller PCB](assets/heat_controller.png)
 
 ## Schematic
 
-![Water heater controller schematic](assets/schematic.png)
+![temperature heater controller schematic](assets/schematic.png)
 
 ## Firmware
 
