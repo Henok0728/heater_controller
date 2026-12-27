@@ -4545,7 +4545,7 @@
 		)
 		(uuid "598019d7-5bc8-4261-a7bf-30eba281ed7a")
 	)
-	(label "stove"
+	(label "heater"
 		(at 139.7 86.36 0)
 		(effects
 			(font
