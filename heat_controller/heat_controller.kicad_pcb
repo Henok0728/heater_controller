@@ -96,7 +96,7 @@
 		(property "Reference" "U1"
 			(at 14.54 -9.7 0)
 			(layer "F.SilkS")
-			(uuid "d88c51f2-da8f-4b4a-9ced-a8a80f6f0edb")
+			(uuid "8fe5e701-d0ec-4357-abd7-51523192af5b")
 			(effects
 				(font
 					(size 1 1)
@@ -107,7 +107,7 @@
 		(property "Value" "HLK-PM01"
 			(at 14.54 14.7 0)
 			(layer "F.Fab")
-			(uuid "f37e0965-ea5b-4476-9bdc-c0ccac49e43d")
+			(uuid "04cc5853-a861-4413-a4ac-f9df9ddf5e8f")
 			(effects
 				(font
 					(size 1 1)
@@ -119,7 +119,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "87b2e908-e288-49b4-9793-2cb65dc49919")
+			(uuid "b92efde2-491f-4320-a831-bcc7834022ca")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -130,7 +130,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "cf3856b2-3141-47c7-8519-3bc20ea35155")
+			(uuid "c86936de-901d-4127-8a8f-c7e76965064b")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -708,7 +708,7 @@
 	(footprint "Button_Switch_THT:SW_DIP_SPSTx02_Piano_10.8x6.64mm_W7.62mm_P2.54mm"
 		(layer "F.Cu")
 		(uuid "4c6b0ef8-26d7-4ce7-8b50-e64aaf2c52ad")
-		(at 215.1075 45.38 -90)
+		(at 222.04 45.5 -90)
 		(descr "2x-dip-switch SPST , Piano, row spacing 7.62 mm (300 mils), body size 10.8x6.64mm")
 		(tags "DIP Switch SPST Piano 7.62mm 300mil")
 		(property "Reference" "CB1"
@@ -723,7 +723,7 @@
 			)
 		)
 		(property "Value" "CircuitBreaker_2P_US"
-			(at 12.91 13.7575 90)
+			(at 3 7.04 90)
 			(layer "F.Fab")
 			(uuid "1960d62b-2c7a-4d0e-9e5d-0e2e621326fb")
 			(effects
@@ -1013,7 +1013,7 @@
 			)
 		)
 		(point
-			(at 213.8375 49.19)
+			(at 220.77 49.31)
 			(size 1.27)
 			(layer "F.Fab")
 			(uuid "1751be59-135d-4614-8a97-850f1994a681")
@@ -1081,7 +1081,7 @@
 		(property "Reference" "A1"
 			(at 7.62 -5.08 90)
 			(layer "F.SilkS")
-			(uuid "de617570-d9fd-4ffb-9bdc-990c7dd59ecf")
+			(uuid "ae121660-42b0-4175-ae14-a733372edcce")
 			(effects
 				(font
 					(size 1 1)
@@ -1092,7 +1092,7 @@
 		(property "Value" "Arduino_Nano_v3.x"
 			(at 8.89 19.05 0)
 			(layer "F.Fab")
-			(uuid "e91d4957-091d-4399-b2c4-6b59bad213a4")
+			(uuid "15742dab-e0c3-48cd-81c1-8ca5c7e3745a")
 			(effects
 				(font
 					(size 1 1)
@@ -1105,7 +1105,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e1cf2115-0242-4d77-b1c8-424eddf7c574")
+			(uuid "0f0a6f04-8f15-4c8d-aa17-35deeaaf98ce")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1118,7 +1118,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "0eb47313-6567-4c7a-8eb1-63cceee6c400")
+			(uuid "00c4514d-342c-449d-b880-fe66d180a67c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1820,11 +1820,11 @@
 	(footprint "Capacitor_THT:C_Radial_D4.0mm_H7.0mm_P1.50mm"
 		(layer "F.Cu")
 		(uuid "68be8504-430e-46e6-97c2-99ab5b980594")
-		(at 210.6075 61 90)
+		(at 211 61 180)
 		(descr "C, Radial series, Radial, pin pitch=1.50mm, diameter=4mm, height=7mm, Non-Polar Electrolytic Capacitor")
 		(tags "C Radial series Radial pin pitch 1.50mm diameter 4mm height 7mm Non-Polar Electrolytic Capacitor")
 		(property "Reference" "C1"
-			(at 0.75 -3.25 90)
+			(at 0.75 -3.25 0)
 			(layer "F.SilkS")
 			(uuid "060c1fdc-2ae3-40b7-9702-05b8c52c8e50")
 			(effects
@@ -1835,7 +1835,7 @@
 			)
 		)
 		(property "Value" "0.1uF"
-			(at 0.75 3.25 90)
+			(at 0.75 3.25 0)
 			(layer "F.Fab")
 			(uuid "e7312119-d326-4c13-a396-2ea4686c51fd")
 			(effects
@@ -1846,7 +1846,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 90)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "cf0b3b25-bbbe-4f80-b802-e3032840c489")
@@ -1857,7 +1857,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 0 0 90)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "13c6491f-f8c8-47a9-9b54-9914ed2b0784")
@@ -1868,7 +1868,7 @@
 			)
 		)
 		(property "KiLib_Generator" "capacitor/THT/other"
-			(at 0 0 90)
+			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "909790c9-06de-4253-a545-62b51c950fe9")
@@ -1925,7 +1925,7 @@
 			(uuid "c283b811-1906-4ded-b1be-57e1eca08bca")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0.75 0 90)
+			(at 0.75 0 0)
 			(layer "F.Fab")
 			(uuid "ae661e9e-93bb-4c29-a59d-156b3ec57490")
 			(effects
@@ -1936,7 +1936,7 @@
 			)
 		)
 		(pad "1" thru_hole circle
-			(at 0 0 90)
+			(at 0 0 180)
 			(size 1.2 1.2)
 			(drill 0.6)
 			(layers "*.Cu" "*.Mask")
@@ -1946,7 +1946,7 @@
 			(uuid "70fdf39a-5492-4671-a122-28d980015dab")
 		)
 		(pad "2" thru_hole circle
-			(at 1.5 0 90)
+			(at 1.5 0 180)
 			(size 1.2 1.2)
 			(drill 0.6)
 			(layers "*.Cu" "*.Mask")
@@ -2475,7 +2475,7 @@
 		(property "Reference" "C2"
 			(at 3.75 -2.67 90)
 			(layer "F.SilkS")
-			(uuid "83817678-38de-4fef-92dc-1031575f407a")
+			(uuid "c4944736-15a1-4460-9b07-d63d3dd8085e")
 			(effects
 				(font
 					(size 1 1)
@@ -2486,7 +2486,7 @@
 		(property "Value" "220uF"
 			(at 3.75 2.67 90)
 			(layer "F.Fab")
-			(uuid "0bccce0d-e5ce-44ba-8246-934410667823")
+			(uuid "9886ec30-143c-426f-ba12-a2eee1ed34d8")
 			(effects
 				(font
 					(size 1 1)
@@ -2498,7 +2498,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "13a50e45-d629-4fcd-81ed-422fd53e067c")
+			(uuid "07f3a28e-2907-4c55-bc92-fdeca6da761c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2509,7 +2509,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "19ecd785-0612-457f-8887-d548181f87d7")
+			(uuid "d6e879ae-dda5-41c5-943c-48cf6ffc96b2")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3701,7 +3701,7 @@
 		(property "Reference" "K1"
 			(at 8.1 9.2 0)
 			(layer "F.SilkS")
-			(uuid "4b9a228b-a784-432e-a626-e40519a9cb84")
+			(uuid "c9475934-40be-4e30-9a5e-f9c5dc8866b9")
 			(effects
 				(font
 					(size 1 1)
@@ -3712,7 +3712,7 @@
 		(property "Value" "SANYOU_SRD_Form_C"
 			(at 6 -10.1 0)
 			(layer "F.Fab")
-			(uuid "a8ca33c5-4cb8-4281-9dc9-6ef210df41a9")
+			(uuid "77f0d35b-116b-4725-8004-18ce6e2c5edb")
 			(effects
 				(font
 					(size 1 1)
@@ -3725,7 +3725,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "645d9de9-e9be-42d5-ae47-cc0c8d2f97cc")
+			(uuid "0a7e5102-d0ec-4f1a-9859-6d05312ebe03")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3738,7 +3738,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "adb14079-6ca1-4b6d-a957-975c18e8ebe1")
+			(uuid "5c7bee8c-5457-4864-888d-075cdbcce4a5")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4116,7 +4116,7 @@
 			(drill 1.3)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/stove")
+			(net "/heater")
 			(pintype "passive")
 			(uuid "324a2e6a-e1de-4930-aa2d-262b1b901aca")
 		)
@@ -4404,7 +4404,7 @@
 	)
 	(gr_text "Temperature Control System By Henok Gizaw\n"
 		(at 183 38.5 0)
-		(layer "Edge.Cuts")
+		(layer "B.Adhes")
 		(uuid "1e0cf0c0-69f6-4fa0-87f9-19e03611dfc6")
 		(effects
 			(font
@@ -4413,6 +4413,70 @@
 			)
 			(justify left bottom)
 		)
+	)
+	(segment
+		(start 177 86)
+		(end 141.2075 86)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "GND")
+		(uuid "8d72a7e0-d5b6-4add-bb77-d77d3e6ad18c")
+	)
+	(segment
+		(start 139.2075 84)
+		(end 137.5 84)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "GND")
+		(uuid "ad36f59d-4a10-450b-9f52-3c2fd73c23fb")
+	)
+	(segment
+		(start 141.2075 86)
+		(end 139.2075 84)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "GND")
+		(uuid "b7402f71-7817-4cd5-a63c-03a6fc6c22d8")
+	)
+	(segment
+		(start 137.5 84)
+		(end 129 75.5)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "GND")
+		(uuid "d9fcacd7-58da-4a11-9b6e-aaa4f08f0689")
+	)
+	(segment
+		(start 189.25 73.95)
+		(end 199.5 84.2)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "/heater")
+		(uuid "9d02cc70-218c-4b2d-86b2-635af2eda5a2")
+	)
+	(segment
+		(start 199.5 84.2)
+		(end 199.5 84.5)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "/heater")
+		(uuid "c047fdef-0ecf-4f3b-97ab-48ce9df09003")
+	)
+	(segment
+		(start 129 68)
+		(end 138.2075 68)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "/ VIN{slash}5V")
+		(uuid "86172d01-edae-4965-964a-f3affd09782e")
+	)
+	(segment
+		(start 138.2075 68)
+		(end 139.2075 69)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "/ VIN{slash}5V")
+		(uuid "df450d76-e6a2-4c53-b534-9bd51807ca8d")
 	)
 	(embedded_fonts no)
 )
