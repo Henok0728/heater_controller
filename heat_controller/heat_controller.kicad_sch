@@ -5298,14 +5298,15 @@
 				)
 			)
 		)
-		(property "Value" "+5V"
-			(at 191.77 72.39 0)
+		(property "Value" "VIN/+5V"
+			(at 194.31 76.1999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
